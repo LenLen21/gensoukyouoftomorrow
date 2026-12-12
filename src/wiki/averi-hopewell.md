@@ -1,7 +1,7 @@
 ---
 title: Averi Hopewell
-description: "Averi Medley Hopewell is an original character created by Mastivo: a demon detective from Detroit in Mastivo's own Gensokyo, a Touhou Project fan continuity."
-notice: "**Averi Hopewell is an original character created by Mastivo.** I made them for my own version of Gensokyo, a fan continuity based on the Touhou Project. They aren't an official Touhou character, and the canon characters on this page are my own takes on them."
+description: "Averi Medley Hopewell is an original character created by Len: a demon detective from Detroit in Len's own Gensokyo, a Touhou Project fan continuity."
+notice: "**Averi Hopewell is an original character created by Len.** I made them for my own version of Gensokyo, a fan continuity based on the Touhou Project. They aren't an official Touhou character, and the canon characters on this page are my own takes on them."
 infobox:
   heading: Averi Medley Hopewell
   image: /images/averi-portrait.png
@@ -9,9 +9,9 @@ infobox:
   caption: Averi waving (art by Mist1etoe_o)
   rows:
     - label: Created by
-      value: Mastivo
+      value: Len
     - label: Setting
-      value: Mastivo's Gensokyo (Touhou Project fan continuity)
+      value: Len's Gensokyo (Touhou Project fan continuity)
     - label: Species
       value: Demon (anomaly)
     - label: Pronouns
