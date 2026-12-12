@@ -5,7 +5,7 @@ notice: "**Averi Hopewell is an original character created by Len.** I made them
 infobox:
   heading: Averi Medley Hopewell
   image: /images/averi-portrait.png
-  image_alt: 'Sketch of Averi Hopewell, a short demon with messy black hair, red eyes and a fanged smile, waving. They wear a dark coat over a red Hawaiian shirt with white flowers. A note beside them reads "cute..." with a heart.'
+  image_alt: Sketch of Averi Hopewell, a short demon with messy black hair, red eyes and a fanged smile, waving. They wear a dark coat over a red Hawaiian shirt with white flowers. A note beside them reads "cute..." with a heart.
   caption: Averi waving (art by Mist1etoe_o)
   rows:
     - label: Created by
@@ -25,7 +25,7 @@ infobox:
     - label: Occupation
       value: Detective (unofficial); former ghostbuster
     - label: Ability
-      value: 'Upādāna (<ruby>ウパーダーナ<rt>upādāna</rt></ruby>); official title "the Ability of Controlling Possessions?"'
+      value: Upādāna (<ruby>ウパーダーナ<rt>upādāna</rt></ruby>); official title "the Ability of Controlling Possessions?"
     - label: Residence
       value: Cabin near the Human Village
     - label: Affiliation
@@ -38,7 +38,7 @@ infobox:
       value: My comics; *UPĀDĀNA* (in development)
 ---
 
-**Averi Medley Hopewell** is an original character I created for my Touhou Project fan continuity. In the setting, Averi is a demon from Detroit who works as Gensokyo's unofficial detective, investigating *anomalies*: paranormal creatures that fall outside Gensokyo's natural order. I depict them as physically weaker than an ordinary human, unable to use danmaku effectively, and held in low regard by most of Gensokyo outside the Palace of Earth Spirits. Averi is the protagonist of my in-development fangame *UPĀDĀNA* and appears in my comics.
+**Averi Medley Hopewell** is an original character I created for my Touhou Project fan continuity. In the setting, Averi is a demon from Detroit who works as Gensokyo's unofficial detective, investigating _anomalies_: paranormal creatures that fall outside Gensokyo's natural order. I depict them as physically weaker than an ordinary human, unable to use danmaku effectively, and held in low regard by most of Gensokyo outside the Palace of Earth Spirits. Averi is the protagonist of my in-development fangame _UPĀDĀNA_ and appears in my comics.
 
 ## Creation and development
 
@@ -46,17 +46,17 @@ I created Averi around 2025. I think of them as a side character in a world that
 
 Averi's obscurity is a running joke, both in-universe and for readers, and I think it gets funnier the less known they are. I deliberately keep the character simple so they don't overshadow the rest of the cast, and I limit their social circle to the residents of the Palace of Earth Spirits. The stories they appear in are mainly comedic, with heavier themes kept in the background.
 
-The character's ability is named after the Buddhist concept of *upādāna* ("attachment"), although its in-universe philosophy is my own invention and isn't meant to represent Buddhist teaching. My approach to it, and to Averi's fighting style, was influenced by Hirohiko Araki's *JoJo's Bizarre Adventure*.
+The character's ability is named after the Buddhist concept of _upādāna_ ("attachment"), although its in-universe philosophy is my own invention and isn't meant to represent Buddhist teaching. My approach to it, and to Averi's fighting style, was influenced by _JoJo's Bizarre Adventure_.
 
 ## Appearance
 
 Averi is short, with messy, fluffy black hair. I usually draw them in an oversized dark coat, a bright red Hawaiian shirt, baggy dark pants and red shoes. They seldom change clothes, since their ability keeps them clean, and they occasionally wear round red-lensed sunglasses that glow in the dark.
 
-Their right arm is a porcelain prosthesis made by Alice Margatroid; their flesh has grown over it, and faint doll joints show when the arm is uncovered. Like other demons, Averi gives off a sweet scent, which makes animals distrust them.
+Their right arm is a porcelain prosthesis (Almost always hidden by their coat) made by Alice Margatroid; their flesh has grown over it, and faint doll joints show when the arm is uncovered. Like other demons, Averi gives off a sweet scent, which makes animals distrust them.
 
 ## Personality
 
-![Doodle of Averi Hopewell in a simple cartoon style, shrugging with a smug, half-lidded look. A Japanese speech bubble beside them reads まあ、世界の終わりってわけじゃないし、ね？](/images/averi-kkhta.jpg ("It's not like it's the end of the world, eh?"))
+![Doodle of Averi Hopewell in a simple cartoon style, shrugging with a smug, half-lidded look. A Japanese speech bubble beside them reads まあ、世界の終わりってわけじゃないし、ね？](/images/averi-kkhta.jpg "\"It's not like it's the end of the world, eh?\"")
 
 I write Averi as flamboyant, self-assured and openly narcissistic, with the ego working as a defense against feeling inadequate. They're intelligent but impulsive, resourceful, and willing to act despite how easily they get hurt. Their boasting is only ever about themself; they don't put other people down. I think of them as fundamentally good but irritating: their kind acts aren't secretly selfish, and their rude ones aren't secretly noble.
 
@@ -102,7 +102,6 @@ Yukari likes Averi and sees them as a rare harmless anomaly. Averi can't stand h
 
 ## Trivia
 
-- Averi doesn't need to eat, but loves food.
 - They play checkers with the Human Village elders and dream of becoming a checkers champion.
 - They're bad with kids and sometimes make them cry by accident.
 - They write everything down, and trust their ability to keep things safe more than they trust themself.
