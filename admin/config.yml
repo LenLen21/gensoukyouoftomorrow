@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: omastivo2077-ai/gensoukyouoftomorrow
+  repo: LenLen21/gensoukyouoftomorrow
   branch: main
 
 site_url: https://gensoukyouoftomorrow.xyz
