@@ -1,0 +1,37 @@
+---
+layout: base.njk
+permalink: /
+---
+<div class="columns">
+  <main>
+    {% for post in collections.posts %}
+    <article class="post">
+      <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      <div class="meta">{{ post.date | readableDate }}</div>
+      {% if post.data.summary %}<p>{{ post.data.summary }}</p>{% endif %}
+      <p><a href="{{ post.url }}">Read more &raquo;</a></p>
+    </article>
+    {% endfor %}
+  </main>
+
+  <aside>
+    <div class="box">
+      <h2>About</h2>
+      <p style="margin:0">{{ site.about }}</p>
+    </div>
+    <div class="box">
+      <h2>Wiki</h2>
+      <ul>
+        {% for entry in collections.wiki %}<li><a href="{{ entry.url }}">{{ entry.data.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Recent posts</h2>
+      <ul>
+        {% for post in collections.posts | head(5) %}<li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </aside>
+</div>
