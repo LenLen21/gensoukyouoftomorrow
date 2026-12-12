@@ -1,0 +1,29 @@
+---
+layout: base.njk
+---
+<main class="wiki">
+  <h1>{{ title }}</h1>
+
+  <div class="notice">{{ (notice or "This page covers **Mastivo's Gensokyo**, my own fan continuity based on the Touhou Project. It isn't official canon.") | mdInline | safe }}</div>
+
+  {% if infobox %}
+  <div class="infobox">
+    <div class="title">{{ infobox.heading or title }}</div>
+    {% if infobox.image %}
+    <div class="image">
+      <img src="{{ infobox.image }}" alt="{{ infobox.image_alt }}">
+      {% if infobox.caption %}<div class="caption">{{ infobox.caption | mdInline | safe }}</div>{% endif %}
+    </div>
+    {% endif %}
+    {% if infobox.rows %}
+    <table>
+      {% for row in infobox.rows %}
+      <tr><th>{{ row.label }}</th><td>{{ row.value | mdInline | safe }}</td></tr>
+      {% endfor %}
+    </table>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  {{ content | safe }}
+</main>
