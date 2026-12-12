@@ -1,6 +1,6 @@
 # Gensokyo of Tomorrow
 
-Source for https://gensoukyouoftomorrow.xyz, Mastivo's blog and wiki.
+Source for https://gensoukyouoftomorrow.xyz, Len's blog and wiki.
 
 ## Editing (phone or computer)
 
