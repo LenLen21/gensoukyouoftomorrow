@@ -1,41 +1,32 @@
-# Gensokyo of Tomorrow — site files
+# Gensokyo of Tomorrow
 
-Plain HTML + one CSS file. No build tools, nothing to install.
+Source for https://gensoukyouoftomorrow.xyz, Mastivo's blog and wiki.
 
-## Folder layout
+## Editing (phone or computer)
 
-- `index.html`: blog front page (newest post on top)
-- `archive.html`: list of every post
-- `posts/`: one HTML file per post
-- `wiki/`: wiki pages (`wiki/index.html` lists them)
-- `style.css`: the whole theme (colors are at the top)
-- `POST-TEMPLATE.html`: copy this to start a new post
+Go to https://gensoukyouoftomorrow.xyz/admin/ and sign in with your GitHub token.
+Every time you save, the site rebuilds by itself and updates in a minute or two.
 
-## Writing a new post
+You can also edit the Markdown files directly on GitHub (pencil icon).
 
-1. Copy `POST-TEMPLATE.html` into `posts/` and rename it like `2026-12-20-my-post.html`
-   (date first, lowercase, dashes, no spaces).
-2. Replace `POST TITLE` (in two places), the date, and the paragraphs.
-3. In `index.html`, copy one `<article class="post">` block, paste it **above** the others,
-   and change the title, date, short summary and link.
-4. Add one line to `archive.html` and to "Recent posts" in the `index.html` sidebar.
-5. Upload or push the folder.
+## Where things live
 
-## Adding a wiki page
+- `src/posts/`: blog posts, one Markdown file each (`2026-12-20-my-post.md`)
+- `src/wiki/`: wiki pages, one Markdown file each (`averi-hopewell.md`)
+- `images/`: pictures
+- `src/style.css`: the whole look (colors at the top)
+- `src/_includes/`: page templates
+- `src/_data/site.json`: site title, tagline, footer
+- `admin/`: the editor (Sveltia CMS)
+- `CNAME`: keeps the custom domain connected. Don't delete it.
 
-Copy `wiki/averi-hopewell.html`, rename it, replace the content, keep the
-"not official Touhou canon" notice, then link it from `wiki/index.html`
-and the Wiki box in the `index.html` sidebar.
+## How it works
 
-## Previewing on your computer
-
-The links start with `/`, so opening the files by double-clicking won't
-load the CSS correctly. Run a tiny local server from inside this folder instead:
-
-    python -m http.server 8000
-
-then open http://localhost:8000
+Eleventy turns the Markdown into plain HTML, and the GitHub Actions workflow in
+`.github/workflows/deploy.yml` publishes it to GitHub Pages after every commit.
+Everything is plain text in this repo, so downloading it (Code → Download ZIP)
+is a full backup.
 
 ## Never rename a page once it's online
 
-Other sites and search engines remember the address.
+The file name is the page's address (`averi-hopewell.md` → `/wiki/averi-hopewell.html`).
