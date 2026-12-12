@@ -126,6 +126,26 @@ hr { border: 0; border-top: 1px dashed var(--border); margin: 28px 0; }
 .infobox th { color: var(--muted); font-weight: normal; width: 40%; }
 @media (max-width: 700px) { .infobox { float: none; width: 100%; margin: 0 0 16px; } }
 
+.infobox .image { padding: 8px; text-align: center; border-top: 1px solid var(--border); }
+.infobox .image img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.infobox .image .caption { color: var(--muted); font-size: 12px; margin-top: 6px; }
+
+/* Wikipedia-style thumbnail further down the article */
+figure.thumb {
+  float: right;
+  clear: right;
+  width: 260px;
+  margin: 4px 0 16px 20px;
+  padding: 6px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+figure.thumb img { width: 100%; height: auto; display: block; }
+figure.thumb figcaption { color: var(--muted); font-size: 12px; padding: 6px 2px 0; }
+@media (max-width: 700px) { figure.thumb { float: none; width: 100%; margin: 0 0 16px; } }
+
+.wiki h2 { clear: none; overflow: hidden; }
+
 ruby rt { font-size: 0.6em; color: var(--muted); }
 
 footer.site {
