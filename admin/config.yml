@@ -1,0 +1,76 @@
+# Sveltia CMS settings: what the editor at /admin/ can edit.
+
+backend:
+  name: github
+  repo: omastivo2077-ai/gensoukyouoftomorrow
+  branch: main
+
+site_url: https://gensoukyouoftomorrow.xyz
+display_url: https://gensoukyouoftomorrow.xyz
+
+# Pictures you upload in the editor go here
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: src/posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - label: Summary
+        name: summary
+        widget: text
+        required: false
+        hint: One or two sentences shown on the front page.
+      - { label: Post, name: body, widget: markdown }
+
+  - name: wiki
+    label: Wiki pages
+    label_singular: Wiki page
+    folder: src/wiki
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - label: Description
+        name: description
+        widget: text
+        hint: One sentence that search engines show under the page title. Mention what it is and that it's your fan continuity.
+      - label: Notice box
+        name: notice
+        widget: text
+        required: false
+        hint: The disclaimer at the top. Leave empty to use the default one.
+      - label: Infobox
+        name: infobox
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: Infobox heading, name: heading, widget: string, required: false }
+          - { label: Picture, name: image, widget: image, required: false }
+          - label: Picture description
+            name: image_alt
+            widget: string
+            required: false
+            hint: Describe the picture in words. Search engines and LLMs read this.
+          - { label: Caption, name: caption, widget: string, required: false }
+          - label: Rows
+            name: rows
+            widget: list
+            required: false
+            summary: "{{label}}: {{value}}"
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Value, name: value, widget: string }
+      - label: Page text
+        name: body
+        widget: markdown
+        hint: 'To add a captioned picture on the right, use: ![description](/images/file.jpg "Caption")'
