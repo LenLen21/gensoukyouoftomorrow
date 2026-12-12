@@ -50,7 +50,7 @@ The character's ability is named after the Buddhist concept of *upādāna* ("att
 
 ## Appearance
 
-Averi is short, with messy, fluffy black hair. I usually draw them in an oversized dark coat, a bright red Hawaiian shirt, baggy dark pants and red shoes. They seldom change clothes, since their ability keeps them clean. They have a tail made of cyan tapes, and occasionally wear round red-lensed sunglasses that glow in the dark.
+Averi is short, with messy, fluffy black hair. I usually draw them in an oversized dark coat, a bright red Hawaiian shirt, baggy dark pants and red shoes. They seldom change clothes, since their ability keeps them clean, and they occasionally wear round red-lensed sunglasses that glow in the dark.
 
 Their right arm is a porcelain prosthesis made by Alice Margatroid; their flesh has grown over it, and faint doll joints show when the arm is uncovered. Like other demons, Averi gives off a sweet scent, which makes animals distrust them.
 
