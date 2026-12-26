@@ -1,0 +1,12 @@
+{%- set t = i18n[lang or "en"] -%}
+{%- set wikiPages = collections.wiki_ja if lang == "ja" else collections.wiki -%}
+<main class="wiki">
+  <h1>{{ t.wikiTitle }}</h1>
+  <div class="notice">{{ t.wikiIndexNotice | safe }}</div>
+
+  <h2>{{ t.wikiPages }}</h2>
+  <ul>
+    {% for entry in wikiPages %}<li><a href="{{ entry.url }}">{{ entry.data.title }}</a>{% if entry.data.description %}: {{ entry.data.description }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+</main>
