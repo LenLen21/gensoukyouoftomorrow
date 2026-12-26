@@ -1,0 +1,38 @@
+{%- set t = i18n[lang or "en"] -%}
+{%- set posts = collections.posts_ja if lang == "ja" else collections.posts -%}
+{%- set wikiPages = collections.wiki_ja if lang == "ja" else collections.wiki -%}
+<div class="columns">
+  <main>
+    {% for post in posts | head(10) %}
+    <article class="post">
+      <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      <div class="meta">{{ post.date | readableDate(lang) }} · <a href="{{ post.url }}">{{ t.permalink }}</a></div>
+      {{ post.content | safe }}
+    </article>
+    <hr>
+    {% endfor %}
+    <p><a href="{{ t.prefix }}/archive.html">{{ t.olderPosts }}</a></p>
+  </main>
+
+  <aside>
+    <div class="box">
+      <h2>{{ t.aboutBox }}</h2>
+      <p style="margin:0">{{ t.about }}</p>
+      <p style="margin:8px 0 0"><a href="{{ t.prefix }}/about.html">{{ t.moreAbout }}</a></p>
+    </div>
+    <div class="box">
+      <h2>{{ t.wikiBox }}</h2>
+      <ul>
+        {% for entry in wikiPages %}<li><a href="{{ entry.url }}">{{ entry.data.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="box">
+      <h2>{{ t.recentPosts }}</h2>
+      <ul>
+        {% for post in posts | head(5) %}<li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </aside>
+</div>
