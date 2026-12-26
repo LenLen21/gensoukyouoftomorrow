@@ -74,3 +74,76 @@ collections:
         name: body
         widget: markdown
         hint: 'To add a captioned picture on the right, use: ![description](/images/file.jpg "Caption")'
+
+  - name: pages
+    label: Pages
+    files:
+      - label: About me
+        name: about
+        file: src/about.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text, required: false, hint: One sentence search engines show under the page title. }
+          - { name: layout, widget: hidden, default: page.njk }
+          - { name: permalink, widget: hidden, default: /about.html }
+          - { label: Text, name: body, widget: markdown }
+
+  # ---------- 日本語版 (Japanese) ----------
+  # Give a translation the SAME file name as the English page so the language switch links them.
+
+  - name: posts_ja
+    label: ブログ記事（日本語）
+    label_singular: ブログ記事
+    folder: src/ja/posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields:
+      - { label: タイトル, name: title, widget: string }
+      - { label: 日付, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: 概要, name: summary, widget: text, required: false }
+      - { label: 本文, name: body, widget: markdown }
+
+  - name: wiki_ja
+    label: Wikiページ（日本語）
+    label_singular: Wikiページ
+    folder: src/ja/wiki
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: タイトル, name: title, widget: string }
+      - { label: 説明文, name: description, widget: text }
+      - { label: 注意書き, name: notice, widget: text, required: false }
+      - label: インフォボックス
+        name: infobox
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: 見出し, name: heading, widget: string, required: false }
+          - { label: 画像, name: image, widget: image, required: false }
+          - { label: 画像の説明, name: image_alt, widget: string, required: false }
+          - { label: キャプション, name: caption, widget: string, required: false }
+          - label: 項目
+            name: rows
+            widget: list
+            required: false
+            summary: "{{label}}: {{value}}"
+            fields:
+              - { label: 項目名, name: label, widget: string }
+              - { label: 内容, name: value, widget: string }
+      - { label: 本文, name: body, widget: markdown }
+
+  - name: pages_ja
+    label: ページ（日本語）
+    files:
+      - label: 自己紹介
+        name: about_ja
+        file: src/ja/about.md
+        fields:
+          - { label: タイトル, name: title, widget: string }
+          - { label: 説明文, name: description, widget: text, required: false }
+          - { name: layout, widget: hidden, default: page.njk }
+          - { name: permalink, widget: hidden, default: /ja/about.html }
+          - { label: 本文, name: body, widget: markdown }
