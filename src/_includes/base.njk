@@ -1,31 +1,39 @@
+{%- set L = lang or "en" -%}
+{%- set t = i18n[L] -%}
+{%- set alt = page.url | otherLang(L, collections.all) -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ t.htmlLang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="zE1aON13G6EWRH2L2nhA2xYkcwsQmCWZL6QnQOhXw84">
-  <title>{% if title and title != site.title %}{{ title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ description or summary or site.about }}">
+  <title>{% if title and title != t.title %}{{ title }} · {{ t.title }}{% else %}{{ t.title }}{% endif %}</title>
+  <meta name="description" content="{{ description or summary or t.about }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {%- if alt.exists %}
+  <link rel="alternate" hreflang="{{ t.htmlLang }}" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="{{ 'en' if L == 'ja' else 'ja' }}" href="{{ site.url }}{{ alt.url }}">
+  {%- endif %}
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <div class="wrap">
 
   <header class="site">
-    <h1><a href="/">{{ site.title }}</a></h1>
-    <p class="tagline">{{ site.tagline }}</p>
+    <h1><a href="{{ t.prefix }}/">{{ t.title }}</a></h1>
+    <p class="tagline">{{ t.tagline }}</p>
     <nav>
-      <a href="/">Blog</a>
-      <a href="/wiki/">Wiki</a>
-      <a href="/archive.html">Archive</a>
-      <a href="/about.html">About</a>
+      <a href="{{ t.prefix }}/">{{ t.nav.blog }}</a>
+      <a href="{{ t.prefix }}/wiki/">{{ t.nav.wiki }}</a>
+      <a href="{{ t.prefix }}/archive.html">{{ t.nav.archive }}</a>
+      <a href="{{ t.prefix }}/about.html">{{ t.nav.about }}</a>
+      <a class="lang-switch" href="{{ alt.url }}" hreflang="{{ 'en' if L == 'ja' else 'ja' }}"{% if not alt.exists %} title="{{ t.noTranslation }}"{% endif %}>{{ t.switchLabel }}</a>
     </nav>
   </header>
 
   {{ content | safe }}
 
-  <footer class="site">{{ footer or site.footer }}</footer>
+  <footer class="site">{{ t.footer }}</footer>
 
 </div>
 </body>
