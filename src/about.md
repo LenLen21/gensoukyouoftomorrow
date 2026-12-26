@@ -1,22 +1,14 @@
 ---
-title: About
-description: "About Len, the Touhou fan behind Gensokyo of Tomorrow, a blog and wiki for his own Gensokyo fan continuity."
+title: About me~
+description: "About Len, the Touhou fan behind Gensokyo of Tomorrow: a blog for his Touhou works, thoughts and his OC, Averi Hopewell."
 layout: page.njk
 permalink: /about.html
 ---
 
-Hi, I'm **Len**. I'm a Touhou fan who makes things: comics, a fangame, and now this site.
+The name's **Len**, and I'm a huge Touhou Project fan… kind of. I made this little blog to keep all my Touhou-related works and thoughts in one place. Smart, huh?
 
-**Gensokyo of Tomorrow** is my blog and wiki for my own version of Gensokyo. It's a fan continuity based on ZUN's Touhou Project, with its own rules, its own anomalies and one very unlucky demon detective, [Averi Hopewell](/wiki/averi-hopewell.html). Nothing here is official Touhou canon.
+I'm mostly a 2D artist, but I know a thing or two about 3D as well, even though it's not my focus. I started drawing around 2024, so I'm nowhere near the level I want to be at yet, but that's the beauty of creating, right? That urge to keep improving is an art in its own right, hehehe.
 
-## What I'm working on
+If you've checked my Twitter, you've probably noticed a certain little demon in a Hawaiian shirt. That's [Averi Hopewell](/wiki/averi-hopewell.html), my child, and the one I draw the most. The way I see it, every single Touhou character has already been drawn thousands of times, so I focus on one nobody cares about. That way every drawing is unique and special… well, at least to me, lol.
 
-- **Comics** starring Averi and the residents of the Palace of Earth Spirits. I write them in Japanese.
-- ***UPĀDĀNA***, a first-person, low-poly adventure fangame where you play as Averi.
-- This wiki, which I'll keep filling in as the setting grows.
-
-## About this site
-
-I built it so my characters and lore live somewhere I own, instead of on a platform that could disappear. Expect dev updates, art, lore notes and the occasional ramble.
-
-Art on this site is mine unless a caption says otherwise.
+That's it. Stay tuned for posts here. I mean, why wouldn't you? HAH!
