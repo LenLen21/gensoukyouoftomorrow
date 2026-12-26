@@ -1,10 +1,11 @@
 ---
 layout: base.njk
 ---
+{%- set t = i18n[lang or "en"] -%}
 <article class="post">
   <h1>{{ title }}</h1>
-  <div class="meta">{{ page.date | readableDate }}</div>
+  <div class="meta">{{ page.date | readableDate(lang) }}</div>
   {{ content | safe }}
   <hr>
-  <p><a href="/">&laquo; Back to the blog</a></p>
+  <p><a href="{{ t.prefix }}/">{{ t.backToBlog }}</a></p>
 </article>
