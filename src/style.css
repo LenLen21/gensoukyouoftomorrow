@@ -47,6 +47,16 @@ header.site h1 a { color: var(--text); text-decoration: none; }
 header.site .tagline { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
 header.site nav { margin-top: 10px; font-size: 13px; }
 header.site nav a { margin-right: 14px; }
+header.site nav .lang-switch {
+  float: right;
+  margin-right: 0;
+  padding: 1px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--accent);
+}
+header.site nav .lang-switch:hover { border-color: var(--accent); }
 
 /* ---------- two-column layout ---------- */
 .columns { display: flex; gap: 32px; align-items: flex-start; }
@@ -147,6 +157,9 @@ figure.thumb figcaption { color: var(--muted); font-size: 12px; padding: 6px 2px
 .wiki h2 { clear: none; overflow: hidden; }
 
 ruby rt { font-size: 0.6em; color: var(--muted); }
+
+/* Japanese text doesn't use italics */
+:lang(ja) em, :lang(ja) i { font-style: normal; }
 
 footer.site {
   border-top: 1px solid var(--border);
